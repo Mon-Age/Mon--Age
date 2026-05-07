@@ -89,5 +89,5 @@ github.com/Mon-Age/verilog-projects
 ---
 
 ## Connect
-
+- LinkedIN https://www.linkedin.com/in/muhammed-afsal-89398431b
 Electronics and Communication Engineering Student from Kerala, India.
